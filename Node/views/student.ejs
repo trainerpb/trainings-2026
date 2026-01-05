@@ -1,0 +1,19 @@
+<!-- views/names.ejs -->
+<html>
+
+<head>
+    <title>Names Express</title>
+</head>
+
+<body>
+    <h2>Names List:</h2>
+    <ul>
+        <% students.forEach(function(n) { %>
+            <li>
+                <%= n %>
+            </li>
+            <% }); %>
+    </ul>
+</body>
+
+</html>
