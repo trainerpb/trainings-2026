@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee" version="5.0">
+
+    
+    
+
+<servlet>
+<servlet-name>Sudip</servlet-name>
+<servlet-class>demo.HelloServlet</servlet-class>
+</servlet>
+
+
+<servlet-mapping>
+<servlet-name>Sudip</servlet-name>
+<url-pattern>/shaiba</url-pattern>
+</servlet-mapping>
+
+
+</web-app>
